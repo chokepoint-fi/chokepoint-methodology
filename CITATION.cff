@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "Chokepoint Intelligence Methodology: Disclosure Grade v1.1 and 7-Layer Infrastructure Dependency Graph Algebra"
+message: "If you reference this methodology, schema contract, or 7-layer dependency model, please cite it using the metadata below."
+type: software
+authors:
+  - name: "Chokepoint Intelligence"
+    website: "https://chokepoint.fi"
+    email: "team@chokepoint.fi"
+version: "1.1.0"
+date-released: "2026-12-04"
+url: "https://chokepoint.fi/fine-print/disclosure-score-methodology/"
+repository-code: "https://github.com/chokepoint-fi/chokepoint-methodology"
+license:
+  - CC-BY-4.0
+  - Apache-2.0
+keywords:
+  - fintech infrastructure
+  - banking-as-a-service
+  - concentration risk
+  - disclosure grading
+  - dependency graph
+  - stablecoin reserves
+  - operational resilience
+abstract: >-
+  Deterministic methodology for evaluating public infrastructure disclosure
+  (Disclosure Grade v1.1) and modeling multi-layer operational and reserve
+  contagion across banks, e-money institutions, card programs, settlement
+  stablecoins, reserves, fiat rails, smart contracts, and custodians.

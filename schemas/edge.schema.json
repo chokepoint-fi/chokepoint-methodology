@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chokepoint.fi/schemas/4.2.0-cp1lite/edge.schema.json",
+  "title": "Chokepoint Dependency Edge (4.2.0-cp1lite)",
+  "type": "object",
+  "required": [
+    "source",
+    "target",
+    "relation_type"
+  ],
+  "properties": {
+    "source": {
+      "type": "string",
+      "minLength": 2
+    },
+    "target": {
+      "type": "string",
+      "minLength": 2
+    },
+    "relation_type": {
+      "type": "string",
+      "enum": [
+        "bin_sponsorship",
+        "bin_sponsorship_and_cascade",
+        "card_issuance",
+        "cascade_impact",
+        "white_label_emi_issuer",
+        "settlement_liquidity",
+        "settlement_and_yield",
+        "instant_redemption_rail",
+        "liquidity_buffer",
+        "psm_liquidity_dependency",
+        "reserve_allocation",
+        "reserve_backing",
+        "yield_backing",
+        "shared_issuer_group",
+        "shared_regulatory_perimeter",
+        "rwa_cashback_reward",
+        "fiat_rail_dependency",
+        "iban_provider",
+        "ramp_dependency",
+        "chain_deployment",
+        "spender_contract",
+        "oracle_dependency",
+        "custody_dependency",
+        "prime_broker_exposure",
+        "reserve_custody",
+        "marketing_partnership"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "historical",
+        "inactive"
+      ]
+    },
+    "confidence": {
+      "type": "string",
+      "enum": [
+        "L1",
+        "L2",
+        "L3",
+        "L4",
+        "L5"
+      ]
+    },
+    "source_type": {
+      "type": "string",
+      "enum": [
+        "on-chain",
+        "document",
+        "self_reported",
+        "oracle_por"
+      ]
+    },
+    "metric_type": {
+      "type": "string",
+      "enum": [
+        "tvl_usd",
+        "spend_volume_usd",
+        "share_pct",
+        "dependency_only"
+      ]
+    },
+    "regions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "valid_from": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "valid_to": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "known_from": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    }
+  },
+  "additionalProperties": true
+}
