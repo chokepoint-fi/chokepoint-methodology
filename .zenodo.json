@@ -1,0 +1,22 @@
+{
+  "title": "Chokepoint Intelligence Methodology v1.1 (Schema 4.2.0-cp1lite)",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "description": "Deterministic methodology for evaluating public infrastructure disclosure (Disclosure Grade v1.1) and modeling multi-layer operational and reserve contagion across banks, e-money institutions, card programs, settlement stablecoins, reserves, fiat rails, smart contracts, and custodians. Public documentation: https://chokepoint.fi/fine-print/disclosure-score-methodology/ (Documentation licensed under CC-BY-4.0; JSON schemas licensed under Apache-2.0.)",
+  "creators": [
+    {
+      "name": "Chokepoint Intelligence"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "fintech infrastructure",
+    "banking-as-a-service",
+    "concentration risk",
+    "disclosure grading",
+    "dependency graph",
+    "stablecoin reserves",
+    "operational resilience"
+  ]
+}
