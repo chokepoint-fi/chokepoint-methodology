@@ -1,5 +1,7 @@
 # Chokepoint Intelligence Methodology
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24872789.svg)](https://doi.org/10.5281/zenodo.24872789)
+
 Open methodological specification, 7-layer dependency graph algebra, and JSON Schema contracts for **Chokepoint** (`https://chokepoint.fi/`), published by **Chokepoint Intelligence**.
 
 This repository contains **methodology and schema definitions only**. It contains zero proprietary datasets, zero raw entity records, zero credentials, and zero non-public personal data.
@@ -19,6 +21,11 @@ This repository contains **methodology and schema definitions only**. It contain
 * **No paid placement.** Commercial relationships, if any, are disclosed per entity and carry zero weight in `Disclosure Grade v1.1`.
 * **Informational and research scope only.** Chokepoint does not provide financial, investment, legal, or tax advice, nor does it rank products by advertised yield or fee marketing claims.
 * **Right of Reply:** Factual corrections supported by primary documentation (V1/V2) are handled under a 2-business-day acknowledgment and 10-business-day resolution SLA at `corrections@chokepoint.fi`.
+
+## Permanent Archival & Citation
+
+* **Zenodo DOI (v1.1.1 / Schema 4.2.0-cp1lite):** [`10.5281/zenodo.24872789`](https://doi.org/10.5281/zenodo.24872789)
+* **Suggested citation:** Chokepoint Intelligence (2026). *Chokepoint Intelligence Methodology v1.1 (Schema 4.2.0-cp1lite)*. Zenodo. https://doi.org/10.5281/zenodo.24872789
 
 ## Licensing
 
