@@ -8,7 +8,7 @@ This repository contains **methodology and schema definitions only**. It contain
 
 ## Contents
 
-* `SPEC_DISCLOSURE_GRADE_v1.1.md` - Deterministic formula, weights, grade bands (`AAA` to `D`), and Commercial Weight Firewall for `scoring_v1.1_calibrated`.
+* `SPEC_DISCLOSURE_GRADE_v1.1.md` - Deterministic formula, weights, grade bands (`AAA` to `D`), and Commercial Weight Firewall for `scoring_v1.1.4`.
 * `SPEC_7LAYER_GRAPH_ALGEBRA.md` - 7-layer infrastructure taxonomy, fail-closed propagation rules (`RELATION_RULES`), bitemporal filtering (`valid_at`, `known_at`), regional intersection, and hub caps (`150` nodes / `400` edges).
 * `SPEC_GOVERNANCE_AND_LEGAL.md` - V1-V5 primary-source proof hierarchy, regulatory scope, Commercial Weight Firewall, Right of Reply (`2/10` business days), Corrections Log policy, and coordinated vulnerability disclosure (`ISO/IEC 29147`).
 * `schemas/node.schema.json` - Public JSON Schema (Draft 2020-12) for graph nodes (`schema_version: 4.2.0-cp1lite`).

@@ -1,7 +1,7 @@
-# Disclosure Grade v1.1 Specification (`scoring_v1.1_calibrated`)
+# Disclosure Grade v1.1 Specification (`scoring_v1.1.4`)
 
-**Status:** Frozen for January 2027 public release.  
-**Model Version:** `scoring_v1.1_calibrated`  
+**Status:** Frozen for January 2027 public release (Errata v1.1.4; formula weights unchanged).  
+**Model Version:** `scoring_v1.1.4`  
 **Schema Contract:** `4.2.0-cp1lite`
 
 ## 1. Core Formula
@@ -50,8 +50,8 @@ If a card-balance custody gap is documented (`card_funds_storage: not_disclosed`
 | `not_disclosed` or empty | `0` | `0.00` |
 | `safe_smart_account` or `direct_self_custody` (no balance gap) | `20` | `0.10` |
 | `self-custody` / `non-custodial` / `smart contract` (no gap, not prepaid/custodial) | `18` | `0.10` |
-| `mpc` / `hybrid` / `collateral` / `ssb` / `fdic` / `segregated` / `title transfer` / `non-custodial` (no gap) | `12` | `0.08` |
-| Same hybrid/segregated category with balance gap | `8` | `0.05` |
+| `mpc` / `hybrid` / `collateral` / `ssb` / `fdic` / `segregated` / `title transfer` / `non-custodial` / `approve_model` (no gap) | `12` | `0.08` |
+| Same hybrid / segregated / `approve_model` category with balance gap | `8` | `0.05` |
 | Other disclosed custodial structure | `6` | `0.05` |
 
 ### 3.3 Active L1 Issuer Edges (`b_edges`)
@@ -90,7 +90,7 @@ Clamped to `[0.50, 1.00]` rounded to 2 decimal places, unless `struck_off_cap` i
 
 ## 5. Component C: Confirmed Incident Multiplier (`M_incidents`)
 
-Starts at `1.00` and applies the minimum (most severe) applicable multiplier across `confirmed_l2` events linked to the node:
+Starts at `1.00` and applies the minimum (most severe) applicable multiplier across `confirmed_l2` events linked to the node, excluding non-operational event classes (`external_regulatory_action`, `sponsor_supervisory_action`, and `corporate_action`), which are logged neutrally in the event feed and dependency graph without penalizing a card program's `M_incidents`:
 
 * `0.75` for `critical` events involving a `struck off` registry action.
 * `0.82` for other `critical` events without documented user reimbursement or migration.
@@ -98,8 +98,10 @@ Starts at `1.00` and applies the minimum (most severe) applicable multiplier acr
 * `0.92` for `warning` events.
 * `0.95` if a linked L1 issuer has a documented regulatory precept, fine, or enforcement flag and `M_incidents` would otherwise remain `1.00`.
 
+No ad-hoc `closure_multiplier` is applied in `scoring_v1.1.4`; formal program closures and sunsets are represented strictly through verified `confirmed_l2` events and archived display status.
+
 ## 6. Commercial Weight Firewall & Version Roadmap
 
 * **Zero Commercial Weight:** Automated CI invariant tests verify that no affiliate, referral, paid placement, or sponsorship terms exist in the scoring engine, and that injecting commercial metadata fields produces a score delta of `0`.
-* **Orthogonal Signals:** Behavioral and market telemetry (Trustpilot snapshots, X Pulse, Terms diffs, uptime probes) are displayed strictly as orthogonal badges separate from Disclosure Grade.
+* **Orthogonal Signals:** Behavioral and operational telemetry (V1 regulatory dispatches, V2 Terms & T&C diffs, official issuer notices, and uptime probes) are displayed strictly as orthogonal badges separate from Disclosure Grade.
 * **Post-Release v1.2 Scope:** Any future scoring revision (such as incorporating hard V1/V2 registry facts like GLEIF LEI status or verified EIP-55 contract locks) will be published as `v1.2` with a dated entry in the public Corrections Log.
