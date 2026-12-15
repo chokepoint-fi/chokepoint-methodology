@@ -8,7 +8,7 @@ This repository contains **methodology and schema definitions only**. It contain
 
 ## Contents
 
-* `SPEC_DISCLOSURE_GRADE_v1.1.md` - Deterministic formula, weights, grade bands (`AAA` to `D`), and Commercial Weight Firewall for `scoring_v1.1.4`.
+* `SPEC_DISCLOSURE_GRADE_v1.1.md` - Deterministic formula, weights, grade bands (`A+` to `F`), `Decimal` `ROUND_HALF_UP` rounding, `user_remediation` rules, and Commercial Weight Firewall for `scoring_v1.1.5`.
 * `SPEC_7LAYER_GRAPH_ALGEBRA.md` - 7-layer infrastructure taxonomy, fail-closed propagation rules (`RELATION_RULES`), bitemporal filtering (`valid_at`, `known_at`), regional intersection, and hub caps (`150` nodes / `400` edges).
 * `SPEC_GOVERNANCE_AND_LEGAL.md` - V1-V5 primary-source proof hierarchy, regulatory scope, Commercial Weight Firewall, Right of Reply (`2/10` business days), Corrections Log policy, and coordinated vulnerability disclosure (`ISO/IEC 29147`).
 * `schemas/node.schema.json` - Public JSON Schema (Draft 2020-12) for graph nodes (`schema_version: 4.2.0-cp1lite`).
@@ -31,3 +31,7 @@ This repository contains **methodology and schema definitions only**. It contain
 
 * **Specifications and documentation (`*.md`):** Creative Commons Attribution 4.0 International (`CC-BY-4.0`, see `LICENSE-DOCS.md`).
 * **JSON Schemas (`schemas/*.json`):** Apache License 2.0 (`Apache-2.0`, see `LICENSE-CODE.md`).
+
+## Contributions & Read-Only Mirror Policy
+
+This repository is published as a **read-only public mirror** of canonical specifications maintained by Chokepoint Intelligence. Unsolicited pull requests are not merged directly; any externally accepted contribution requires a signed CLA/DCO and maintainer review to preserve unambiguous licensing (`CC-BY-4.0` for docs, `Apache-2.0` for schemas). Submit factual corrections or methodology questions via `corrections@chokepoint.fi` (or `team@chokepoint.fi`), and vulnerability reports via `security@chokepoint.fi`.

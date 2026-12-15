@@ -1,7 +1,7 @@
 # Governance, Regulatory Scope & Right of Reply
 
 **Publisher:** Chokepoint Intelligence (`https://chokepoint.fi/`, independent unincorporated read-only financial infrastructure research publication)
-**Version:** `v1.1.2`
+**Version:** `v1.1.5`
 
 ## 1. Informational & Research Scope
 

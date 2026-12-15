@@ -73,5 +73,5 @@ Direction semantics:
 ## 4. Bitemporal Filtering & Regional Intersection
 
 * **Bitemporal Edges:** Every cascade query evaluates edges against `valid_at` (when the relationship existed in reality) and `known_at` (when the relationship was publicly documented), preventing look-ahead bias in historical incident reconstruction.
-* **Regional Intersection:** Multi-hop propagation intersects regional scope constraints along the path. Disjoint regional legs (for example, `EEA`-only and `UK`-only) terminate propagation rather than producing false cross-border contagion.
+* **Regional Intersection:** Multi-hop propagation intersects regional scope constraints along the path. Disjoint regional legs (for example, `EEA`-only and `UK`-only) terminate propagation rather than producing false cross-border propagation.
 * **Precomputed Static Artifacts:** All cascades are precomputed deterministically at build time. Runtime edge workers never execute unbounded graph traversals.

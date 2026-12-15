@@ -6,8 +6,8 @@ authors:
   - name: "Chokepoint Intelligence"
     website: "https://chokepoint.fi"
     email: "team@chokepoint.fi"
-version: "1.1.4"
-date-released: 2026-12-09
+version: "1.1.5"
+date-released: 2026-12-15
 doi: "10.5281/zenodo.24872788"
 url: "https://chokepoint.fi/fine-print/disclosure-score-methodology/"
 repository-code: "https://github.com/chokepoint-fi/chokepoint-methodology"
@@ -23,6 +23,6 @@ keywords:
 abstract: >-
   Deterministic methodology for evaluating public infrastructure disclosure
   (Disclosure Grade v1.1) and modeling multi-layer operational and reserve
-  contagion across banks, e-money institutions, card programs, settlement
+  dependency propagation across banks, e-money institutions, card programs, settlement
   stablecoins, reserves, fiat rails, smart contracts, and custodians.
   Documentation is licensed under CC-BY-4.0; JSON schemas under Apache-2.0.
